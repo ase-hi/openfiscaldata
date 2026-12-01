@@ -997,10 +997,15 @@ function floatingQuickStop(){
       top = Math.min(top, footerTop - footerGap - menuHeight);
     }
 
-    var $visual = $('.title-main-wrap, .main-hero').first();
+    var $visual = $('.title-main-wrap, .main-hero, .fin-hero').first();
     if($visual.length){
       var visualBottom = $visual[0].getBoundingClientRect().bottom / zoom;
       top = Math.max(top, visualBottom + visualGap);
+    }
+    // 메인 : 통합 검색창 윗선에 맞춤
+    var $mainSearch = $('.main-search-form');
+    if($mainSearch.length){
+      top = Math.max(top, $mainSearch[0].getBoundingClientRect().top / zoom);
     }
     $floating.css({top: Math.max(0, top) + 'px', bottom: ''});
   }
@@ -1087,7 +1092,11 @@ function popClose(popup){
   }
 }
 
-function popOpen(popup, callback){
+// 옵션 : popOpen('#id', callback, {bodyScroll:true}) 또는 popOpen('#id', {bodyScroll:true})
+//  - bodyScroll : true 이면 팝업이 열려도 body 스크롤 유지 (기본 false = 스크롤 막음)
+function popOpen(popup, callback, options){
+  if(callback && typeof callback === 'object'){ options = callback; callback = null; }
+  options = options || {};
   let $popup = $(popup);
   scrollPosition = $(window).scrollTop();
   
@@ -1096,8 +1105,10 @@ function popOpen(popup, callback){
 
   $popup.removeAttr('style');
   $popup.fadeIn();
-  $('body, html').css('overflow', 'hidden');
-  $('body').addClass('pop-open');
+  if(!options.bodyScroll){
+    $('body, html').css('overflow', 'hidden');
+    $('body').addClass('pop-open');
+  }
   
   // 팝업이 열린 후 첫 번째 포커스 가능한 요소로 포커스 이동
   setTimeout(() => {
@@ -1920,22 +1931,40 @@ function tooltipInit(){
     });
   }
 
-  // 트리거 클릭 → 토글 (열려 있던 다른 툴팁은 닫는다)
-  $(document).off('click.tooltip').on('click.tooltip', '.tooltip-btn', function(e){
-    e.stopPropagation();
-    var $btn  = $(this);
+  // 툴팁 열기 (열려 있던 다른 툴팁은 닫는다)
+  function open($btn){
     var $wrap = $btn.closest('.tooltip-wrap');
     var $tip  = findTip($btn, $wrap);
-    if(!$tip.length) return;
+    if(!$tip.length || $tip.hasClass('is-open')) return $tip;
 
-    var opened = $tip.hasClass('is-open');
     closeAll();
-    if(opened) return;
-
     $tip.data('tooltipBtn', $btn).data('tooltipWrap', $wrap);
     $tip.appendTo('body').addClass('is-open is-portal');
     position($tip);
     $btn.attr('aria-expanded', 'true');
+    return $tip;
+  }
+
+  // 마우스 오버 → 열기 / 아이콘·툴팁 밖으로 나가면 닫기
+  // (아이콘에서 툴팁으로 마우스를 옮길 수 있도록 닫기를 잠깐 늦춘다)
+  var hoverTimer = null;
+  function cancelHoverClose(){ clearTimeout(hoverTimer); }
+  function hoverClose(){
+    cancelHoverClose();
+    hoverTimer = setTimeout(closeAll, 150);
+  }
+  $(document).off('mouseenter.tooltip').on('mouseenter.tooltip', '.tooltip-btn', function(){
+    cancelHoverClose();
+    open($(this));
+  });
+  $(document).off('mouseleave.tooltip').on('mouseleave.tooltip', '.tooltip-btn, .tooltip.is-open', hoverClose);
+  $(document).off('mouseenter.tooltipTip').on('mouseenter.tooltipTip', '.tooltip.is-open', cancelHoverClose);
+
+  // 트리거 클릭(터치 기기 등) → 열기, 열려 있으면 유지
+  $(document).off('click.tooltip').on('click.tooltip', '.tooltip-btn', function(e){
+    e.stopPropagation();
+    cancelHoverClose();
+    open($(this));
   });
 
   // 닫기 버튼 → 닫고 트리거로 포커스 복귀
@@ -2198,7 +2227,7 @@ $(function(){
   tabMainSwiper();
   inputDel('.inp');
   inputDel('.input-search');
-  inputDel('.main-hero-search');
+  inputDel('.main-search-form');
   scrollDirection();
   floatingQuickStop();
   tryFloatingQuickMobile();

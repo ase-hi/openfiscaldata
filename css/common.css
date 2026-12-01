@@ -529,6 +529,7 @@ html .ui-datepicker.month .ui-datepicker-buttonpane{margin-top:0;border-top:none
     body.wide .page-feedback,
     body.wide .footer{display:none;}
     .container > .contents.wide{width:auto;max-width:none;padding:24px 40px 40px;box-sizing:border-box;}
+    body.wide .floating-quick{display:none;}
 }
 @media all and (max-width:1024px){
     .tab-closable .btn-tab-expand{display:none;}

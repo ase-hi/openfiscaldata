@@ -30,101 +30,100 @@
             }});
         </script>
                 
-        <section class="main-hero is-ai">
-            <div class="main-hero-bg" aria-hidden="true">
-                <!-- <img class="main-hero-scene" src="../images/main/img-main-hero-scene.png" alt=""> -->
-                <img class="main-hero-bg-overlay" src="../images/main/img-main-hero-bg-overlay.png" alt="">
-                <img class="main-hero-glow" src="../images/main/img-main-hero-glow.svg" alt="">
-                <div class="main-hero-bg-mo">
-                    <img class="main-hero-mo-bg" src="../images/main/img-main-hero-mo-bg.png" alt="">
+        <!-- 메인 히어로 : 재정 대시보드 -->
+        <!--
+            [운영 기준] 관리자에서 등록한 액션(타이틀 + 이미지)을 순서대로 노출
+            - 최대 4개까지만 메인에 노출 (5번째 이후 등록 건은 노출하지 않음 → 하단 스크립트 MAX_TABS)
+            - 1번 '모두의재정'은 고정
+            - 2~4번 패널의 차트/정보 영역은 재정원 확정 후 이미지 4컷으로 교체 예정
+              (1) 모두의재정(고정) (2) 3대 재정 한눈에 보기 (3) 중앙재정 수입지출 실적 (4) 국가 채무
+        -->
+        <section class="fin-hero theme-intro" aria-label="재정 한눈에 보기">
+            <div class="fh-bgs" aria-hidden="true">
+                <span class="fh-bg bg-intro is-active"><i class="fh-bubble bubble-tr"></i><i class="fh-bubble bubble-bl"></i></span>
+                <span class="fh-bg bg-navy"></span>
+                <span class="fh-bg bg-blue"></span>
+                <span class="fh-bg bg-purple"></span>
+            </div>
+            <div class="fh-inner">
+                <div class="fh-panels">
+                    <!-- 1. 모두의재정 (고정) -->
+                    <div class="fh-panel panel-intro is-active" role="tabpanel" id="fhPanel1" aria-labelledby="fhTab1" data-theme="intro" data-fixed="true">
+                        <div class="fh-intro">
+                            <div class="main-hero-content">
+                                <p class="tit-slogan">국민과 함께하는 디지털 정부, 더 나은 내일을 만듭니다</p>
+                                <h2 class="tit-visual"><span class="tit-sub">국민 모두의 재정</span><em class="pt1">투명한</em> 재정! <em class="pt2">투명한 대한민국!</em></h2>
+                            </div>
+                            <div class="fh-intro-visual" aria-hidden="true">
+                                <img src="../images/main/img-main-hero-visual.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 2. 3대 재정 한눈에 보기 -->
+                    <div class="fh-panel panel-navy" role="tabpanel" id="fhPanel2" aria-labelledby="fhTab2" data-theme="navy" hidden>
+                        <!-- 컨텐츠 확정 후 이미지 삽입 예정 -->
+                        <div class="fh-visual"></div>
+                    </div>
+                    <!-- 3. 중앙재정 수입지출 실적 -->
+                    <div class="fh-panel panel-blue" role="tabpanel" id="fhPanel3" aria-labelledby="fhTab3" data-theme="blue" hidden>
+                        <!-- 컨텐츠 확정 후 이미지 삽입 예정 -->
+                        <div class="fh-visual"></div>
+                    </div>
+                    <!-- 4. 국가 채무 -->
+                    <div class="fh-panel panel-purple" role="tabpanel" id="fhPanel4" aria-labelledby="fhTab4" data-theme="purple" hidden>
+                        <!-- 컨텐츠 확정 후 이미지 삽입 예정 -->
+                        <div class="fh-visual"></div>
+                    </div>
+                </div>
+                <div class="main-dash-foot">
+                    <div class="fh-tabbar">
+                        <div class="main-dash-tabs" role="tablist" aria-label="재정 대시보드 선택">
+                            <button type="button" role="tab" id="fhTab1" aria-controls="fhPanel1" aria-selected="true" class="is-active">모두의재정</button>
+                            <button type="button" role="tab" id="fhTab2" aria-controls="fhPanel2" aria-selected="false" tabindex="-1">3대 재정 한눈에 보기</button>
+                            <button type="button" role="tab" id="fhTab3" aria-controls="fhPanel3" aria-selected="false" tabindex="-1">중앙재정 수입지출 실적</button>
+                            <button type="button" role="tab" id="fhTab4" aria-controls="fhPanel4" aria-selected="false" tabindex="-1">국가 채무</button>
+                        </div>
+                        <button type="button" class="dash-btn pause fh-pause" aria-label="자동재생 일시정지" aria-pressed="false"></button>
+                    </div>
                 </div>
             </div>
-            <div class="main-hero-visual" aria-hidden="true">
-                <div class="visual">
-                    <img class="main-hero-building" src="../images/main/img-main-building.png" alt="">
-                    <img class="main-hero-bee bee-ai" src="../images/main/img-main-bee-ai.png" alt="">
-                    <img class="main-hero-bee bee-normal" src="../images/main/img-main-bee-search.png" alt="">
-                </div>
-            </div>
-            <div class="main-hero-inner">
-                <div class="main-hero-content">
-                    <h2 class="tit-visual">국민 모두의 재정<br>투명한 재정! 투명한 대한민국!</h2>
-                    <form class="main-hero-search" role="search">
+        </section>
+        <!-- // 메인 히어로 : 재정 대시보드 -->
+        <div class="container" id="content">
+            <div class="main-contents">
+                <!-- 통합 검색 -->
+                <div class="main-search is-ai">
+                    <form class="main-search-form" role="search">
                         <div class="search-mode-toggle" aria-label="검색 방식 선택">
                             <button type="button" class="is-active" data-search-mode="ai" aria-pressed="true">AI 검색</button>
                             <button type="button" data-search-mode="normal" aria-pressed="false">일반 검색</button>
                         </div>
-                        <label for="mainHeroSearchInput" class="sr-only">검색어</label>
-                        <input type="search" id="mainHeroSearchInput" placeholder="대한민국 재정, 무엇이든 물어보세요">
-                        <button type="submit" class="btn-hero-search" aria-label="검색"></button>
+                        <label for="mainSearchInput" class="sr-only">검색어</label>
+                        <input type="search" id="mainSearchInput" placeholder="대한민국 재정, 무엇이든 물어보세요">
+                        <button type="submit" class="btn-main-search" aria-label="검색"></button>
                     </form>
                 </div>
-            </div>
-        </section>
-        <div class="container" id="content">
-            <div class="main-contents">
                 <section class="main-service-group">
-                    <h2>쉽게 보는 재정</h2>
-                    <div class="main-service-grid">
-                        <a href="javascript:void(0);" class="main-service-card color-blue">
-                            <img src="../images/main/ico-finance-understanding.png" alt="">
-                            <span><strong>재정의 이해</strong><em>재정의 운영, 제도에 대한 <br>쉬운 해설</em></span>
-                        </a>
-                        <a href="javascript:void(0);" class="main-service-card color-cyan">
-                            <img src="../images/main/ico-youth-finance.png" alt="">
-                            <span><strong>청소년 재정교실</strong><em>청소년을 위한 재정교실</em></span>
-                        </a>
-                        <a href="javascript:void(0);" class="main-service-card color-indigo">
-                            <img src="../images/main/ico-finance-museum.png" alt="">
-                            <span><strong>온라인 재정박물관</strong><em>재정의 과거 역사와 현재, <br>미래</em></span>
-                        </a>
-                        <a href="javascript:void(0);" class="main-service-card color-navy">
-                            <img src="../images/main/ico-national-finance.png" alt="">
-                            <span><strong>한눈에 보는 국가재정</strong><em>중앙·지방·지방교육재정을 <br>한눈에</em></span>
-                        </a>
-                    </div>
+                    <h2>자주 찾는 서비스</h2>
+                    <ul class="main-quick-grid">
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>상세재정통계</strong><span class="main-quick-body"><em>재정 현황<br>한눈에</em><img src="../images/main/ico-quick-stats.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>국가재정 운용통계</strong><span class="main-quick-body"><em>국가재정의<br>흐름</em><img src="../images/main/ico-quick-operation.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>재정통계분석 AI</strong><span class="main-quick-body"><em>데이터로<br>읽는 재정</em><img src="../images/main/ico-quick-stats-ai.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>재정자료분석 AI</strong><span class="main-quick-body"><em>똑똑한<br>재정자료 분석</em><img src="../images/main/ico-quick-data-ai.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>온라인 재정박물관</strong><span class="main-quick-body"><em>재정의 역사와<br>이야기</em><img src="../images/main/ico-quick-museum.png" alt=""></span></a></li>
+                    </ul>
                 </section>
 
                 <section class="main-service-group">
-                    <h2>깊이 보는 데이터</h2>
-                    <div class="main-service-grid">
-                        <a href="javascript:void(0);" class="main-service-card">
-                            <img src="../images/main/ico-finance-dataset.png" alt="">
-                            <span><strong>재정 데이터셋</strong><em>중앙·지방·지방교육재정 <br>상세 통계</em></span>
-                        </a>
-                        <a href="javascript:void(0);" class="main-service-card">
-                            <img src="../images/main/ico-finance-library.png" alt="">
-                            <span><strong>재정자료실</strong><em>재정자료를 한곳에 모으고, <br>AI가 요약</em></span>
-                        </a>
-                        <a href="javascript:void(0);" class="main-service-card">
-                            <img src="../images/main/ico-statistics-ai.png" alt="">
-                            <span><strong>통계분석 AI</strong><em>시각화 그래프로 한눈에 확인</em></span>
-                        </a>
-                        <a href="javascript:void(0);" class="main-service-card">
-                            <img src="../images/main/ico-finance-law-ai.png" alt="">
-                            <span><strong>재정법령 AI</strong><em>법령 관련 질의에 대한 특화 AI</em></span>
-                        </a>
-                    </div>
+                    <h2>심층 재정 서비스</h2>
+                    <ul class="main-quick-grid">
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>재정사업별 설명자료</strong><span class="main-quick-body"><em>한눈에 이해하는<br>재정사업</em><img src="../images/main/ico-deep-guide.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>국민참여예산</strong><span class="main-quick-body"><em>함께 만드는<br>국가예산</em><img src="../images/main/ico-deep-participation.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>재정교실</strong><span class="main-quick-body"><em>쉽고 재미있는<br>재정 이야기</em><img src="../images/main/ico-deep-class.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>주제별 통계</strong><span class="main-quick-body"><em>주제별로<br>만나는 재정</em><img src="../images/main/ico-deep-topic.png" alt=""></span></a></li>
+                        <li><a href="javascript:void(0);" class="main-quick-card"><strong>세부사업별 재정통계</strong><span class="main-quick-body"><em>데이터로 보는<br>세부사업</em><img src="../images/main/ico-deep-detail.png" alt=""></span></a></li>
+                    </ul>
                 </section>
-
-                <div class="main-budget-summary">
-                    <div class="data">
-                        <strong class="title">올해의 나라살림·2026 본예산</strong>
-                        <span class="divider" aria-hidden="true"></span>
-                        <div class="dl">
-                            <div class="dl-row">
-                                <dl><dt>총수입</dt><dd>675.3조</dd></dl>
-                                <dl><dt>총지출</dt><dd>725.8조</dd></dl>
-                            </div>
-                            <div class="dl-row">
-                                <dl><dt>재정수지</dt><dd>-25.3조</dd></dl>
-                                <dl><dt>국가채무(D1)</dt><dd>1,415조</dd></dl>
-                                <button type="button" class="info" aria-label="예산 정보 안내"></button>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="javascript:void(0);" class="link">한눈에 보는 중앙재정 바로가기</a>
-                </div>
 
                 <div class="main-board-grid">
                     <section class="main-board-card type-notice">
@@ -306,7 +305,70 @@
 
 
         // 공지팝업
-         popOpen('#noticeImagePopup');
+         popOpen('#noticeImagePopup', {bodyScroll:true});  // bodyScroll:true → 팝업 열려도 body 스크롤 유지
+        
+         // 메인 히어로 : 재정 대시보드 탭/자동재생
+        (function(){
+            var $hero = $('.fin-hero');
+            if (!$hero.length) return;
+            var $tabs = $hero.find('[role="tab"]'),
+                $panels = $hero.find('.fh-panel'),
+                $bgs = $hero.find('.fh-bg'),
+                $pause = $hero.find('.dash-btn.pause'),
+                idx = 0, timer = null, paused = false, hold = false, DELAY = 6000,
+                MAX_TABS = 4; // 관리자 등록 액션 중 메인 노출 최대 갯수 (1번 '모두의재정' 고정 포함)
+
+            // 최대 갯수를 넘는 탭/패널은 노출하지 않음
+            if ($tabs.length > MAX_TABS) {
+                $tabs.slice(MAX_TABS).each(function(){ $('#' + $(this).attr('aria-controls')).remove(); }).remove();
+                $tabs = $tabs.slice(0, MAX_TABS);
+                $panels = $hero.find('.fh-panel');
+            }
+
+            function setTab(i, focus){
+                idx = (i + $tabs.length) % $tabs.length;
+                var theme = $panels.eq(idx).data('theme');
+                $tabs.removeClass('is-active').attr({'aria-selected': 'false', tabindex: '-1'})
+                    .eq(idx).addClass('is-active').attr({'aria-selected': 'true', tabindex: '0'});
+                // 탭 목록이 가로로 넘칠 때 현재 탭이 보이도록 가운데로 스크롤
+                var list = $tabs.parent()[0], cur = $tabs[idx];
+                if (list && list.scrollWidth > list.clientWidth) {
+                    var left = list.scrollLeft + (cur.getBoundingClientRect().left - list.getBoundingClientRect().left) - (list.clientWidth - cur.offsetWidth) / 2;
+                    if (list.scrollTo) list.scrollTo({left: left, behavior: 'smooth'}); else list.scrollLeft = left;
+                }
+                if (focus) $tabs.eq(idx).focus();
+                $panels.removeClass('is-active').attr('hidden', true)
+                    .eq(idx).addClass('is-active').removeAttr('hidden');
+                $bgs.removeClass('is-active').filter('.bg-' + theme).addClass('is-active');
+                $hero[0].className = $hero[0].className.replace(/\btheme-\S+/g, '') + ' theme-' + theme;
+            }
+            function play(){
+                clearInterval(timer);
+                if (!paused && !hold) timer = setInterval(function(){ setTab(idx + 1); }, DELAY);
+            }
+
+            $tabs.on('click', function(){ setTab($tabs.index(this)); play(); });
+            $tabs.on('keydown', function(e){
+                var k = e.keyCode, n = null;
+                if (k === 37) n = idx - 1; else if (k === 39) n = idx + 1;
+                else if (k === 36) n = 0; else if (k === 35) n = $tabs.length - 1;
+                if (n !== null){ e.preventDefault(); setTab(n, true); }
+            });
+            $pause.on('click', function(){
+                paused = !paused;
+                $(this).toggleClass('is-paused', paused)
+                    .attr({'aria-label': paused ? '자동재생 시작' : '자동재생 일시정지', 'aria-pressed': String(paused)});
+                play();
+            });
+            // 마우스를 올리거나 포커스가 들어오면 잠시 멈춤
+            $hero.on('mouseenter focusin', function(){ hold = true; play(); })
+                 .on('mouseleave', function(){ hold = $.contains($hero[0], document.activeElement); play(); })
+                 .on('focusout', function(e){ if (!e.relatedTarget || !$.contains($hero[0], e.relatedTarget)) { hold = $hero.is(':hover'); play(); } });
+
+            setTab(0);
+            play();
+        })();
+
 
          
 
@@ -314,7 +376,7 @@
             var mode = $(this).data('search-mode');
             $(this).addClass('is-active').attr('aria-pressed', 'true')
                 .siblings().removeClass('is-active').attr('aria-pressed', 'false');
-            $('.main-hero').toggleClass('is-ai', mode === 'ai');
+            $(this).closest('.main-search').toggleClass('is-ai', mode === 'ai');
         });
 
         //관련사이트트
