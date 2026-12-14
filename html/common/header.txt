@@ -538,7 +538,7 @@
           </div>
         </div>
         <div class="beta-all-menu-foot">
-          <a href="javascript:void(0);" target="_blank" rel="noopener noreferrer" class="beta-link-btn" title="새창열림"><span>열린재정 바로가기</span><svg class="ico-beta-outer" width="14" height="14" aria-hidden="true" focusable="false"><use href="../images/common/simbol.svg#ico-outer-link"></use></svg></a>
+          <a href="javascript:void(0);" target="_blank" rel="noopener noreferrer" class="beta-link-btn" title="새창열림"><span>열린재정</span><svg class="ico-beta-outer" width="14" height="14" aria-hidden="true" focusable="false"><use href="../images/common/simbol.svg#ico-outer-link"></use></svg></a>
           <a href="javascript:void(0);" target="_blank" rel="noopener noreferrer" class="beta-link-btn" title="새창열림"><span>국민참여예산</span><svg class="ico-beta-outer" width="14" height="14" aria-hidden="true" focusable="false"><use href="../images/common/simbol.svg#ico-outer-link"></use></svg></a>
         </div>
       </div>
