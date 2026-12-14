@@ -580,3 +580,44 @@ body:not(.body-main) .top-notice{display:none;}
   .top-notice-util{justify-content:space-between;padding-left:32px;}
 }
 
+
+/* ==========================================================================
+   베타 헤더 (.header.beta) : Beta 배지 · 열린재정 바로가기 · 국민참여예산 바로가기
+   header.txt 의 <header class="header beta"> 에서 beta 클래스만 빼면 기존 헤더로 돌아감
+   ========================================================================== */
+.header .header-menu .logo img.beta-logo,
+.header .header-menu .logo img.beta-badge,
+.header .beta-openfiscal,
+.header .beta-participation{display:none;}
+.header.beta .header-menu .logo img:not(.beta-logo):not(.beta-badge){display:none;}
+.header.beta .header-menu .logo img.beta-logo{display:block;}
+.header.beta .beta-link-btn{--outer-link-color:#fff;display:inline-flex;align-items:center;gap:5px;border-radius:1000px;background:#004AD6;font-weight:700;color:#fff;white-space:nowrap;text-decoration:none;box-sizing:border-box;transition:background-color .2s;}
+.header.beta .beta-link-btn:hover,
+.header.beta .beta-link-btn:focus-visible{background:#0B3FA8;}
+.header.beta .beta-link-btn .ico-beta-outer{flex:none;display:block;}
+@media all and (min-width:1025px){
+    .header.beta .header-menu .logo a{position:relative;}
+    .header.beta .header-menu .logo img.beta-badge{display:block;position:absolute;top:-5px;left:111px;width:67px;height:auto;}
+    .header.beta .beta-openfiscal{display:flex;flex:none;flex-direction:column;align-items:flex-start;gap:4px;margin-left:24px;padding-left:15px;border-left:1px solid #BEBBBB;}
+    .header.beta .beta-openfiscal-txt{font-size:13px;font-weight:700;line-height:14px;letter-spacing:-0.02em;color:#18253C;white-space:nowrap;}
+    .header.beta .beta-openfiscal .beta-link-btn{min-height:21px;padding:2px 11px 2px 10px;font-size:13px;line-height:13px;letter-spacing:-0.015em;}
+    .header.beta .beta-openfiscal .ico-beta-outer{width:11px;height:12px;}
+    .header.beta .beta-participation{display:flex;flex:none;align-items:center;gap:4px;height:32px;margin-left:8px;padding-left:14px;border-left:1px solid #BEBBBB;}
+    .header.beta .beta-participation > *{transform:translateY(-1px);}
+    .header.beta .beta-participation .ico-beta-laptop{flex:none;display:block;width:37px;height:30px;background:url('../images/common/ico-beta-laptop.svg') no-repeat 50% 50%/100% 100%;}
+    .header.beta .beta-participation .beta-link-btn{justify-content:center;width:112px;min-height:24px;margin-top:4px;padding:3px 14px;font-size:13px;line-height:15px;letter-spacing:-0.015em;}
+    .header.beta .beta-participation .ico-beta-outer{width:11.5px;height:11.5px;}
+}
+@media all and (max-width:1024px){
+    .header.beta .header-menu .logo a{position:relative;}
+    .header.beta .header-menu .logo img.beta-badge{display:block;position:absolute;top:-4px;left:79px;width:47px;height:auto;}
+}
+
+/* 베타 : 모바일 전체메뉴 하단 바로가기 버튼 (.all-menu-layer.beta) */
+.all-menu-layer .beta-all-menu-foot{display:none;}
+@media all and (max-width:1024px){
+    .all-menu-layer.beta .beta-all-menu-foot{display:flex;flex:none;gap:8px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #c8cddb;background:#fff;}
+    .all-menu-layer.beta .beta-link-btn{--outer-link-color:#fff;flex:1;min-width:0;display:inline-flex;align-items:center;justify-content:center;gap:4px;height:40px;padding:0 8px;border-radius:8px;background:#004AD6;font-size:15px;font-weight:700;line-height:1.3;color:#fff;letter-spacing:-0.02em;white-space:nowrap;text-decoration:none;box-sizing:border-box;transition:background-color .2s;}
+    .all-menu-layer.beta .beta-link-btn:hover,.all-menu-layer.beta .beta-link-btn:focus-visible{background:#0B3FA8;}
+    .all-menu-layer.beta .beta-link-btn .ico-beta-outer{flex:none;display:block;width:14px;height:14px;}
+}

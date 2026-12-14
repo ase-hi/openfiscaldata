@@ -1,5 +1,5 @@
   <!-- header -->
-  <header class="header">
+  <header class="header beta"><!-- .beta : 베타 오픈 기간 헤더(Beta 배지·열린재정/국민참여예산 바로가기), 클래스 제거 시 기존 헤더 -->
     <div class="masthead">
       <div class="wrapper">
         <div class="masthead-notice">
@@ -48,8 +48,14 @@
         <h1 class="logo">
           <a href="../index.html">
             <img src="../images/common/logo.svg" alt="모두의 재정">
+            <img src="../images/common/logo2.svg" alt="모두의 재정" class="beta-logo">
+            <img src="../images/common/ico-beta-badge.svg" alt="Beta" class="beta-badge">
           </a>
         </h1>
+        <div class="beta-openfiscal">
+          <p class="beta-openfiscal-txt">기존 열린 재정을 이용하고 싶다면!</p>
+          <a href="javascript:void(0);" target="_blank" rel="noopener noreferrer" class="beta-link-btn" title="새창열림"><span>열린재정 바로가기</span><svg class="ico-beta-outer" width="12" height="12" aria-hidden="true" focusable="false"><use href="../images/common/simbol.svg#ico-outer-link"></use></svg></a>
+        </div>
         <nav class="gnb-menu-wrap" id="gnbMenu">
           <ul class="gnb-menu">
             <li class="active">
@@ -268,6 +274,10 @@
             </li>
           </ul>
         </nav>
+        <div class="beta-participation">
+          <i class="ico-beta-laptop" aria-hidden="true"></i>
+          <a href="javascript:void(0);" target="_blank" rel="noopener noreferrer" class="beta-link-btn" title="새창열림"><span>국민참여예산</span><svg class="ico-beta-outer" width="12" height="12" aria-hidden="true" focusable="false"><use href="../images/common/simbol.svg#ico-outer-link"></use></svg></a>
+        </div>
         <div class="header-util pc-hide">
           <button type="button" class="header-util-btn btn-finance-calendar-open">
             <i class="ico-header-calendar" aria-hidden="true"></i>
@@ -320,7 +330,7 @@
   <!-- // 상단 공지 -->
 
 
-    <div class="all-menu-layer" id="allMenuLayer" hidden aria-hidden="true">
+    <div class="all-menu-layer beta" id="allMenuLayer" hidden aria-hidden="true"><!-- .beta : 베타 오픈 기간 모바일 하단 바로가기 버튼 노출, 클래스 제거 시 기존 -->
       <div class="all-menu-dim"></div>
       <div class="all-menu-wrap" role="dialog" aria-modal="true" aria-labelledby="allMenuTitle">
         <div class="all-menu-head">
@@ -526,6 +536,10 @@
               <div class="all-menu-group is-single"><a href="javascript:void(0);" class="all-menu-group-tit">재정관련사이트</a></div>
             </div>
           </div>
+        </div>
+        <div class="beta-all-menu-foot">
+          <a href="javascript:void(0);" target="_blank" rel="noopener noreferrer" class="beta-link-btn" title="새창열림"><span>열린재정 바로가기</span><svg class="ico-beta-outer" width="14" height="14" aria-hidden="true" focusable="false"><use href="../images/common/simbol.svg#ico-outer-link"></use></svg></a>
+          <a href="javascript:void(0);" target="_blank" rel="noopener noreferrer" class="beta-link-btn" title="새창열림"><span>국민참여예산</span><svg class="ico-beta-outer" width="14" height="14" aria-hidden="true" focusable="false"><use href="../images/common/simbol.svg#ico-outer-link"></use></svg></a>
         </div>
       </div>
     </div>  
