@@ -52,13 +52,9 @@
 .fh-bg.bg-intro .fh-bubble{position:absolute;z-index:1;border-radius:50%;}
 .fh-bg.bg-intro .bubble-tr{top:-280px;right:-160px;width:680px;height:680px;background:rgba(255,255,255,.2);}
 .fh-bg.bg-intro .bubble-bl{bottom:-240px;left:-180px;width:480px;height:480px;background:rgba(255,255,255,.16);}
-/* 2~4번 탭 배경 (3대 재정 / 중앙재정 / 국가채무) */
-.fh-bg.bg-navy{background:linear-gradient(155.12deg,#8dd3ff 7.735%,#acdef6 26.754%,#acdef6 62.143%,#83bef5 92.265%);}
-.fh-bg.bg-blue{background:linear-gradient(155.12deg,#6bd3f0 7.735%,#b2e4f4 36.906%,#b2e4f4 72.213%,#75c7e5 92.265%);}
-.fh-bg.bg-purple{background:linear-gradient(155.12deg,#a6b7ff 7.735%,#ccdcff 27.353%,#d0ddf9 69.771%,#82a5f2 92.265%);}
-.fh-bg.bg-navy:before,.fh-bg.bg-blue:before,.fh-bg.bg-purple:before{top:-280px;right:auto;left:calc(50% + 440px);width:680px;height:680px;background:rgba(255,255,255,.07);}
-.fh-bg.bg-navy:after,.fh-bg.bg-blue:after,.fh-bg.bg-purple:after{top:278px;bottom:auto;left:calc(50% - 1140px);width:480px;height:480px;background:rgba(255,255,255,.16);}
-.fh-bg.bg-navy .fh-glow,.fh-bg.bg-blue .fh-glow,.fh-bg.bg-purple .fh-glow{position:absolute;z-index:1;top:-470px;left:calc(50% - 970px);width:1329px;height:1108px;background:url('../images/main/img-main-hero-glow.svg') no-repeat 0 0 / 100% 100%;opacity:.9;}
+.fh-bg.bg-navy{background:linear-gradient(120deg,#2b54dc 0%,#2343c4 45%,#1c2f8e 100%);}
+.fh-bg.bg-blue{background:linear-gradient(120deg,#0a86d4 0%,#1667de 42%,#1f4fd6 70%,#22389a 100%);}
+.fh-bg.bg-purple{background:linear-gradient(120deg,#6a64f2 0%,#4b40d8 45%,#32289a 100%);}
 .fh-inner{position:relative;width:min(1272px,calc(100% - 40px));margin:0 auto;}
 .fh-panels{position:relative;}
 .fh-panel{display:flex;flex-direction:column;min-height:404px;}
@@ -84,17 +80,22 @@
 .fh-visual img{display:block;max-width:100%;height:auto;}
 /* 하단 탭 + 재생/정지 (main-dash-tabs 재사용) */
 .fin-hero .main-dash-foot{justify-content:center;margin-top:16px;}
-.fh-tabbar{display:inline-flex;align-items:center;max-width:100%;padding:6px;border:0;border-radius:12px;background:#000;box-sizing:border-box;}
+.fh-tabbar{display:inline-flex;align-items:center;max-width:100%;padding:5px 6px 5px 5px;border:1px solid rgba(255,255,255,.3);border-radius:12px;background:rgba(255,255,255,.15);box-sizing:border-box;}
 .fh-tabbar .main-dash-tabs{min-width:0;padding:0;border:0;border-radius:0;background:none;}
-.fh-tabbar .main-dash-tabs [role="tab"]{height:38px;line-height:38px;color:#fff;}
-.fh-tabbar .main-dash-tabs [role="tab"].is-active{background:#fff;color:#1f2228;box-shadow:0 2px 3px rgba(10,30,90,.15);}
-.fh-tabbar .fh-pause{position:relative;flex:none;width:38px;height:38px;margin-left:25px;border:0;border-radius:8px;background:transparent no-repeat 50% 50%;cursor:pointer;transition:background-color .2s;}
+.fh-tabbar .fh-pause{position:relative;flex:none;width:42px;height:42px;margin-left:25px;border:0;border-radius:8px;background:transparent no-repeat 50% 50%;cursor:pointer;transition:background-color .2s;}
 .fh-tabbar .fh-pause:before{content:'';position:absolute;top:50%;left:-13px;width:1px;height:20px;margin-top:-10px;background:rgba(255,255,255,.4);}
 .fh-tabbar .fh-pause{background-image:url("data:image/svg+xml,%3Csvg width='10' height='12' viewBox='0 0 10 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='1' width='2.5' height='12' rx='1' fill='%23FFFFFF'/%3E%3Crect x='6.5' width='2.5' height='12' rx='1' fill='%23FFFFFF'/%3E%3C/svg%3E");}
 .fh-tabbar .fh-pause.is-paused{background-image:url("data:image/svg+xml,%3Csvg width='12' height='14' viewBox='0 0 12 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 1.5L10.5 7L2 12.5V1.5Z' fill='%23FFFFFF'/%3E%3C/svg%3E");}
+.theme-intro .fh-tabbar .fh-pause{background-image:url("data:image/svg+xml,%3Csvg width='10' height='12' viewBox='0 0 10 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='1' width='2.5' height='12' rx='1' fill='%231E3A8A'/%3E%3Crect x='6.5' width='2.5' height='12' rx='1' fill='%231E3A8A'/%3E%3C/svg%3E");}
+.theme-intro .fh-tabbar .fh-pause.is-paused{background-image:url("data:image/svg+xml,%3Csvg width='12' height='14' viewBox='0 0 12 14' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 1.5L10.5 7L2 12.5V1.5Z' fill='%231E3A8A'/%3E%3C/svg%3E");}
+.theme-intro .fh-tabbar{border-color:rgba(255,255,255,.8);background:rgba(255,255,255,.15);}
+.theme-intro .fh-tabbar .fh-pause:before{background:rgba(30,58,138,.2);}
+.theme-intro .main-dash-tabs [role="tab"]{color:#1e3a8a;}
+.theme-intro .main-dash-tabs [role="tab"].is-active{color:#1f2228;}
 @media all and (min-width:1025px) and (hover:hover){
-  .fh-tabbar .main-dash-tabs [role="tab"]:not(.is-active):hover{background:rgba(255,255,255,.16);}
-  .fh-tabbar .fh-pause:hover{background-color:rgba(255,255,255,.16);}
+  .theme-intro .main-dash-tabs [role="tab"]:not(.is-active):hover{background:rgba(255,255,255,.5);}
+  .fh-tabbar .fh-pause:hover{background-color:rgba(255,255,255,.12);}
+  .theme-intro .fh-tabbar .fh-pause:hover{background-color:rgba(255,255,255,.5);}
 }
 @media (prefers-reduced-motion:reduce){
   .fh-bg,.fh-panel.is-active{transition:none;animation:none;}

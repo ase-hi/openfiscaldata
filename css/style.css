@@ -1240,7 +1240,7 @@
 .play-card-list > li{min-width:0;}
 .play-card{display:flex;flex-direction:column;width:100%;border:1px solid #b1b8be;border-radius:12px;overflow:hidden;background:#fff;box-sizing:border-box;transition:border-color .2s,box-shadow .2s;}
 .play-card .thumb{position:relative;width:100%;aspect-ratio:302/172;background:#fff;overflow:hidden;}
-/* .play-card .thumb:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,0.4) 0%,rgba(0,0,0,0) 100%);pointer-events:none;} */
+.play-card .thumb:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,0.4) 0%,rgba(0,0,0,0) 100%);pointer-events:none;}
 .play-card .thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s;}
 .play-card .info{padding:20px 24px;box-sizing:border-box;}
 .play-card .info-row{display:flex;align-items:center;justify-content:space-between;gap:12px;}

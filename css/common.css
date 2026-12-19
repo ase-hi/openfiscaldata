@@ -765,7 +765,6 @@ html .ui-datepicker.month .ui-datepicker-buttonpane{margin-top:0;border-top:none
 .pagination-wrap{margin-top:40px;}
 .pagination-type{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;}
 .pagination-type .ico-pg-arrow{display:block;flex-shrink:0;width:20px;height:20px;background-color:currentColor;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:50% 50%;mask-position:50% 50%;-webkit-mask-size:auto 100%;mask-size:auto 100%;}
-.pagination-type .ico-pg-arrow + .ico-pg-arrow{margin-left:-15px;}
 .pagination-type .pg-prev,
 .pagination-type .pg-next{display:flex;align-items:center;height:40px;padding:0 8px;border:none;background:#fff;border-radius:6px;cursor:pointer;font-size:17px;line-height:1.5;color:#363b4a;transition:background-color .2s, color .2s;}
 .pagination-type .pg-prev{padding-left:4px;}
