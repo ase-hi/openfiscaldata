@@ -54,164 +54,20 @@
                     </div>
                     <!-- 2. 3대 재정 한눈에 보기 -->
                     <div class="fh-panel panel-navy" role="tabpanel" id="fhPanel2" aria-labelledby="fhTab2" data-theme="navy" hidden>
-                        <div class="fd-dash fd-three">
-                            <div class="fd-row">
-                                <div class="fd-card fd-scale">
-                                    <div class="fd-scale-head">
-                                        <div class="fd-scale-tit"><h3 class="fd-tit-sm">재정지출 규모</h3><button type="button" class="btn-fd-info" aria-label="재정지출 규모 안내"><img src="../images/common/ico-tooltip-info.svg" alt=""></button></div>
-                                        <div class="fd-year-form">
-                                            <select aria-label="기준 연도 선택"><option value="2026" selected>2026</option><option value="2025">2025</option><option value="2024">2024</option></select>
-                                            <button type="button" class="btn-xsm st-dark">확인</button>
-                                        </div>
-                                    </div>
-                                    <ul class="fd-scale-list">
-                                        <li><a href="javascript:void(0);" class="row"><span class="lbl">중앙재정</span><span class="val"><strong>727.9</strong> 조원</span><i class="ico-fd-arrow" aria-hidden="true"></i></a><p class="sub"><span>* 지방재정이전 지출</span><span><b>246.5</b> 조원 (34%)</span></p></li>
-                                        <li><a href="javascript:void(0);" class="row"><span class="lbl">지방재정</span><span class="val"><strong>480.1</strong> 조원</span><i class="ico-fd-arrow" aria-hidden="true"></i></a><p class="sub"><span>* 일반회계+특별회계 순계</span><span><b>341.9</b> 조원</span></p></li>
-                                        <li><a href="javascript:void(0);" class="row"><span class="lbl">지방교육재정</span><span class="val"><strong>93.8</strong> 조원</span><i class="ico-fd-arrow" aria-hidden="true"></i></a></li>
-                                    </ul>
-                                </div>
-                                <div class="fd-card fd-gbar-card">
-                                    <h3 class="fd-sub-tit">재정지출 3개년 추이</h3>
-                                    <div class="fd-gbar fd-gbar-three" data-max="823" role="img" aria-label="재정지출 3개년 추이 (단위 조원) 2024년 중앙재정 656.6, 지방재정 433.9, 지방교육재정 93.4, 2025년 중앙재정 673.3, 지방재정 454.6, 지방교육재정 94.9, 2026년 중앙재정 727.9, 지방재정 480.1, 지방교육재정 93.8">
-                                        <ul class="fd-gbar-plot">
-                                            <li><span class="bar c-central" data-val="656.6"><em>656.6</em></span><span class="bar c-local" data-val="433.9"><em>433.9</em></span><span class="bar c-edu" data-val="93.4"><em>93.4</em></span><span class="year">2024</span></li>
-                                            <li><span class="bar c-central" data-val="673.3"><em>673.3</em></span><span class="bar c-local" data-val="454.6"><em>454.6</em></span><span class="bar c-edu" data-val="94.9"><em>94.9</em></span><span class="year">2025</span></li>
-                                            <li><span class="bar c-central" data-val="727.9"><em>727.9</em></span><span class="bar c-local" data-val="480.1"><em>480.1</em></span><span class="bar c-edu" data-val="93.8"><em>93.8</em></span><span class="year">2026</span></li>
-                                        </ul>
-                                    </div>
-                                    <ul class="fd-legend"><li><i class="c-central"></i>중앙재정</li><li><i class="c-local"></i>지방재정</li><li><i class="c-edu"></i>지방교육재정</li></ul>
-                                </div>
-                                <div class="fd-card fd-gbar-card">
-                                    <h3 class="fd-sub-tit">재정수입 3개년 추이</h3>
-                                    <div class="fd-gbar fd-gbar-three" data-max="823" role="img" aria-label="재정수입 3개년 추이 (단위 조원) 2024년 중앙재정 612.2, 지방재정 433.9, 지방교육재정 86.7, 2025년 중앙재정 651.6, 지방재정 454.6, 지방교육재정 88.7, 2026년 중앙재정 675.2, 지방재정 480.1, 지방교육재정 89">
-                                        <ul class="fd-gbar-plot">
-                                            <li><span class="bar c-central" data-val="612.2"><em>612.2</em></span><span class="bar c-local" data-val="433.9"><em>433.9</em></span><span class="bar c-edu" data-val="86.7"><em>86.7</em></span><span class="year">2024</span></li>
-                                            <li><span class="bar c-central" data-val="651.6"><em>651.6</em></span><span class="bar c-local" data-val="454.6"><em>454.6</em></span><span class="bar c-edu" data-val="88.7"><em>88.7</em></span><span class="year">2025</span></li>
-                                            <li><span class="bar c-central" data-val="675.2"><em>675.2</em></span><span class="bar c-local" data-val="480.1"><em>480.1</em></span><span class="bar c-edu" data-val="89"><em>89</em></span><span class="year">2026</span></li>
-                                        </ul>
-                                    </div>
-                                    <ul class="fd-legend"><li><i class="c-central"></i>중앙재정</li><li><i class="c-local"></i>지방재정</li><li><i class="c-edu"></i>지방교육재정</li></ul>
-                                </div>
-                            </div>
-                            <div class="fd-notes">
-                                <p class="fd-note">※ 각 재정 규모에는 3대 재정 간 이전재원 등이 중복 포함되어 있으므로 단순 합산할 수 없습니다.</p>
-                                <p class="fd-note">※ 중앙재정 총지출(내부·보전거래 제외), 지방재정 총계, 지방교육재정 통합재정지출(내부·보전거래 제외) 기준 당초 예산입니다. (기금 포함)</p>
-                            </div>
+                        <div class="fh-visual">
+                            <img src="../images/main/img-fh-dash-three.png" alt="3대 재정 한눈에 보기. 2026년 재정지출 규모: 중앙재정 727.9조원(지방재정이전 지출 246.5조원, 34%), 지방재정 480.1조원(일반회계+특별회계 순계 341.9조원), 지방교육재정 93.8조원. 재정지출 3개년 추이(중앙/지방/지방교육, 조원): 2024년 656.6/433.9/93.4, 2025년 673.3/454.6/94.9, 2026년 727.9/480.1/93.8. 재정수입 3개년 추이: 2024년 612.2/433.9/86.7, 2025년 651.6/454.6/88.7, 2026년 675.2/480.1/89. 각 재정 규모에는 3대 재정 간 이전재원 등이 중복 포함되어 있으므로 단순 합산할 수 없습니다. 중앙재정 총지출(내부·보전거래 제외), 지방재정 총계, 지방교육재정 통합재정지출(내부·보전거래 제외) 기준 당초 예산입니다(기금 포함).">
                         </div>
                     </div>
                     <!-- 3. 중앙재정 수입지출 실적 -->
                     <div class="fh-panel panel-blue" role="tabpanel" id="fhPanel3" aria-labelledby="fhTab3" data-theme="blue" hidden>
-                        <div class="fd-dash fd-split">
-                            <div class="fd-card fd-kpi">
-                                <h3 class="fd-tit-sm">중앙재정 수입 · 지출</h3>
-                                <ul class="fd-kpi-list">
-                                    <li><span class="lbl">총수입</span><strong class="val">675.3조</strong><span class="desc">2026년 본예산 700.6조원</span></li>
-                                    <li><span class="lbl">총지출</span><strong class="val">630.2조</strong><span class="desc">2026년 본예산 753.1조원</span></li>
-                                </ul>
-                                <p class="fd-source">* 자료: 월간재정동향 26년 12월호 · 단위: 조원</p>
-                            </div>
-                            <div class="fd-flow-col">
-                                <div class="fd-card fd-flow fd-flow-rev">
-                                    <div class="fd-flow-top">
-                                        <h3 class="fd-flow-tit">총수입<span>(26년 9월 기준)</span></h3>
-                                        <div class="fd-progress" data-val="675.3" data-total="700.6"><span class="track" role="img" aria-label="총수입 진도율 96.3%"><i class="fill"><em>96.3%</em></i></span><span class="txt">675.3조원 / 700.6조원</span></div>
-                                    </div>
-                                    <div class="fd-flow-body">
-                                        <div class="fd-trend" data-max="837" role="img" aria-label="총수입 최근 5년 추이 (단위 조원) 2022 617.8, 2023 573.9, 2024 594.5, 2025 637.4, 2026.10 누계 675.3">
-                                            <ul class="fd-trend-plot">
-                                                <li ><span class="bar" data-val="617.8"><em>617.8</em></span><span class="year">2022</span></li>
-                                                <li ><span class="bar" data-val="573.9"><em>573.9</em></span><span class="year">2023</span></li>
-                                                <li ><span class="bar" data-val="594.5"><em>594.5</em></span><span class="year">2024</span></li>
-                                                <li ><span class="bar" data-val="637.4"><em>637.4</em></span><span class="year">2025</span></li>
-                                                <li class="is-current"><span class="bar" data-val="675.3"><em>675.3</em></span><span class="year">2026.10 누계</span></li>
-                                            </ul>
-                                            <svg class="fd-trend-line" aria-hidden="true"></svg>
-                                        </div>
-                                        <div class="fd-comp">
-                                            <div class="fd-donut" role="img" aria-label="총수입 구성비 국세 수입 63.6%, 기금 수입 30.8%, 세외 수입 5.6%, 세입 세출외 None%"></div>
-                                            <ul class="fd-comp-list">
-                                                <li data-pct="63.6" data-color="#6DD0F6"><span class="name"><i></i><span>국세 수입</span></span><span class="num">432.2 · 63.6%</span></li>
-                                                <li data-pct="30.8" data-color="#1295D2"><span class="name"><i></i><span>기금 수입<small>(사회보장기금 123.7)</small></span></span><span class="num">207.4 · 30.8%</span></li>
-                                                <li data-pct="5.6" data-color="#173E8D"><span class="name"><i></i><span>세외 수입</span></span><span class="num">35.7 · 5.6%</span></li>
-                                                <li data-pct="0" data-color="#BFC8D3"><span class="name"><i></i><span>세입 세출외</span></span><span class="num">0.0</span></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="fd-card fd-flow fd-flow-exp">
-                                    <div class="fd-flow-top">
-                                        <h3 class="fd-flow-tit">총지출<span>(26년 9월 기준)</span></h3>
-                                        <div class="fd-progress" data-val="584.9" data-total="753.1"><span class="track" role="img" aria-label="총지출 진도율 83.6%"><i class="fill"><em>83.6%</em></i></span><span class="txt">584.9조원 / 753.1조원</span></div>
-                                    </div>
-                                    <div class="fd-flow-body">
-                                        <div class="fd-trend" data-max="837" role="img" aria-label="총지출 최근 5년 추이 (단위 조원) 2022 682.4, 2023 610.7, 2024 638.0, 2025 684.1, 2026.10 누계 630.2">
-                                            <ul class="fd-trend-plot">
-                                                <li ><span class="bar" data-val="682.4"><em>682.4</em></span><span class="year">2022</span></li>
-                                                <li ><span class="bar" data-val="610.7"><em>610.7</em></span><span class="year">2023</span></li>
-                                                <li ><span class="bar" data-val="638.0"><em>638.0</em></span><span class="year">2024</span></li>
-                                                <li ><span class="bar" data-val="684.1"><em>684.1</em></span><span class="year">2025</span></li>
-                                                <li class="is-current"><span class="bar" data-val="630.2"><em>630.2</em></span><span class="year">2026.10 누계</span></li>
-                                            </ul>
-                                            <svg class="fd-trend-line" aria-hidden="true"></svg>
-                                        </div>
-                                        <div class="fd-comp">
-                                            <div class="fd-donut" role="img" aria-label="총지출 구성비 예산 64.3%, 기금 지출 29.5%, 세입 세출외 0.03%"></div>
-                                            <ul class="fd-comp-list">
-                                                <li data-pct="64.3" data-color="#DDE4ED"><span class="name"><i></i><span>예산<small>(일반회계 331.0 / 특별회계 81.2)</small></span></span><span class="num">441.8 · 64.3%</span></li>
-                                                <li data-pct="29.5" data-color="#C52B2C"><span class="name"><i></i><span>기금 지출<small>(사회보장기금 71.3)</small></span></span><span class="num">188.3 · 29.5%</span></li>
-                                                <li data-pct="0.03" data-color="#DF7E00"><span class="name"><i></i><span>세입 세출외</span></span><span class="num">0.2 · 0.03%</span></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+                        <div class="fh-visual">
+                            <img src="../images/main/img-fh-dash-flow.png" alt="중앙재정 수입·지출. 총수입 675.3조(2026년 본예산 700.6조원), 총지출 630.2조(2026년 본예산 753.1조원). 총수입(26년 9월 기준): 진도율 96.3%(675.3조원/700.6조원), 최근 5년 추이 2022년 617.8, 2023년 573.9, 2024년 594.5, 2025년 637.4, 2026.10 누계 675.3, 구성비 국세 수입 432.2(63.6%), 기금 수입 207.4(30.8%, 사회보장기금 123.7), 세외 수입 35.7(5.6%), 세입 세출외 0.0. 총지출(26년 9월 기준): 진도율 83.6%(584.9조원/753.1조원), 최근 5년 추이 2022년 682.4, 2023년 610.7, 2024년 638.0, 2025년 684.1, 2026.10 누계 630.2, 구성비 예산 441.8(64.3%, 일반회계 331.0/특별회계 81.2), 기금 지출 188.3(29.5%, 사회보장기금 71.3), 세입 세출외 0.2(0.03%). 자료: 월간재정동향 26년 12월호, 단위: 조원.">
                         </div>
                     </div>
                     <!-- 4. 국가 채무 -->
                     <div class="fh-panel panel-purple" role="tabpanel" id="fhPanel4" aria-labelledby="fhTab4" data-theme="purple" hidden>
-                        <div class="fd-dash fd-split">
-                            <div class="fd-card fd-kpi">
-                                <h3 class="fd-tit-sm">대한민국 국가채무</h3>
-                                <ul class="fd-kpi-list fd-kpi-debt">
-                                    <li><span class="lbl">25년 국가채무 총계</span><strong class="val">1,305.2조</strong><span class="desc">중앙정부 1,268.1조 | 지방정부 37.1조</span></li>
-                                    <li><span class="lbl">중앙정부 채무</span><strong class="val">1,380.5조</strong><span class="desc">26년 10월 기준</span></li>
-                                </ul>
-                            </div>
-                            <div class="fd-debt-col">
-                                <div class="fd-card fd-debt-card">
-                                    <div class="fd-debt-info">
-                                        <h3 class="fd-tit-md">국가채무 총 규모 추이</h3>
-                                        <ul class="fd-legend fd-legend-col"><li><i class="c-debt-central"></i>중앙정부 채무</li><li><i class="c-debt-local"></i>지방정부 순채무</li><li><i class="c-gdp"></i>GDP 대비</li></ul>
-                                    </div>
-                                    <div class="fd-combo" data-max="2000" data-line-min="34.5" data-line-max="63.3" role="img" aria-label="국가채무 총 규모 추이 (단위 조원) 2020년 합계 846.6, 중앙정부 채무 819.2, 지방정부 순채무 27.5, GDP 대비 41.1%, 2021년 합계 970.7, 중앙정부 채무 809.1, 지방정부 순채무 31.5, GDP 대비 43.7%, 2022년 합계 1,067.4, 중앙정부 채무 1,000.2, 지방정부 순채무 33.9, GDP 대비 45.8%, 2023년 합계 1,126.8, 중앙정부 채무 1,050.8, 지방정부 순채무 34.3, GDP 대비 46.8%, 2024년 합계 1,175.0, 중앙정부 채무 1,100.7, 지방정부 순채무 33.9, GDP 대비 45.8%, 2025년 합계 1,305.2, 중앙정부 채무 1,268.1, 지방정부 순채무 37.1, GDP 대비 48.8%">
-                                        <ul class="fd-combo-plot">
-                                            <li data-gdp="41.1"><span class="pill">846.6</span><span class="bar c-debt-central" data-val="819.2"><em>819.2</em></span><span class="bar c-debt-local" data-val="27.5"><em>27.5</em></span><span class="year">2020</span></li>
-                                            <li data-gdp="43.7"><span class="pill">970.7</span><span class="bar c-debt-central" data-val="809.1"><em>809.1</em></span><span class="bar c-debt-local" data-val="31.5"><em>31.5</em></span><span class="year">2021</span></li>
-                                            <li data-gdp="45.8"><span class="pill">1,067.4</span><span class="bar c-debt-central" data-val="1000.2"><em>1,000.2</em></span><span class="bar c-debt-local" data-val="33.9"><em>33.9</em></span><span class="year">2022</span></li>
-                                            <li data-gdp="46.8"><span class="pill">1,126.8</span><span class="bar c-debt-central" data-val="1050.8"><em>1,050.8</em></span><span class="bar c-debt-local" data-val="34.3"><em>34.3</em></span><span class="year">2023</span></li>
-                                            <li data-gdp="45.8"><span class="pill">1,175.0</span><span class="bar c-debt-central" data-val="1100.7"><em>1,100.7</em></span><span class="bar c-debt-local" data-val="33.9"><em>33.9</em></span><span class="year">2024</span></li>
-                                            <li data-gdp="48.8"><span class="pill">1,305.2</span><span class="bar c-debt-central" data-val="1268.1"><em>1,268.1</em></span><span class="bar c-debt-local" data-val="37.1"><em>37.1</em></span><span class="year">2025</span></li>
-                                        </ul>
-                                        <svg class="fd-combo-line" aria-hidden="true"></svg>
-                                    </div>
-                                </div>
-                                <div class="fd-card fd-debt-card">
-                                    <div class="fd-debt-info">
-                                        <h3 class="fd-tit-md">중앙정부 채무</h3>
-                                        <p class="fd-unit">26년 10월 기준</p>
-                                    </div>
-                                    <div class="fd-gbar fd-gbar-central" data-max="1652" role="img" aria-label="중앙정부 채무 (단위 조원) 2021 939.1, 2022 1,033.4, 2023 1,092.5, 2024 1,141.2, 2025 1,268.1, 2026.10 1,380.5">
-                                        <ul class="fd-gbar-plot">
-                                            <li><span class="bar c-debt-central" data-val="939.1"><em>939.1</em></span><span class="year">2021</span></li>
-                                            <li><span class="bar c-debt-central" data-val="1033.4"><em>1,033.4</em></span><span class="year">2022</span></li>
-                                            <li><span class="bar c-debt-central" data-val="1092.5"><em>1,092.5</em></span><span class="year">2023</span></li>
-                                            <li><span class="bar c-debt-central" data-val="1141.2"><em>1,141.2</em></span><span class="year">2024</span></li>
-                                            <li><span class="bar c-debt-central" data-val="1268.1"><em>1,268.1</em></span><span class="year">2025</span></li>
-                                            <li><span class="bar c-debt-central" data-val="1380.5"><em>1,380.5</em></span><span class="year">2026.10</span></li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
+                        <div class="fh-visual">
+                            <img src="../images/main/img-fh-dash-debt.png" alt="대한민국 국가채무. 25년 국가채무 총계 1,305.2조(중앙정부 1,268.1조, 지방정부 37.1조), 중앙정부 채무 1,380.5조(26년 10월 기준). 국가채무 총 규모 추이(합계/중앙정부 채무/지방정부 순채무, 조원, GDP 대비): 2020년 846.6/819.2/27.5, 41.1%, 2021년 970.7/809.1/31.5, 43.7%, 2022년 1,067.4/1,000.2/33.9, 45.8%, 2023년 1,126.8/1,050.8/34.3, 46.8%, 2024년 1,175.0/1,100.7/33.9, 45.8%, 2025년 1,305.2/1,268.1/37.1, 48.8%. 중앙정부 채무(26년 10월 기준, 조원): 2021년 939.1, 2022년 1,033.4, 2023년 1,092.5, 2024년 1,141.2, 2025년 1,268.1, 2026.10 1,380.5.">
                         </div>
                     </div>
                 </div>

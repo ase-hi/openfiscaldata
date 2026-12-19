@@ -13,9 +13,9 @@
 .fd-card{position:relative;background:rgba(255,255,255,.4);border:1px solid rgba(255,255,255,.6);border-radius:12px;box-sizing:border-box;}
 
 /* 공통 : 타이틀 */
-.fd-tit-sm{margin:0;font-size:17px;font-weight:600;line-height:1.5;color:#191b2e;}
+.fd-tit-sm{margin:0;font-size:20px;font-weight:600;line-height:1.5;color:#191b2e;}
 .fd-tit-md{margin:0;font-size:20px;font-weight:600;line-height:1.5;color:#000;}
-.fd-sub-tit{margin:0;font-size:17px;font-weight:600;line-height:1.5;color:#363b4a;}
+.fd-sub-tit{margin:0;font-size:20px;font-weight:600;line-height:1.5;color:#363b4a;}
 .fd-unit{font-size:13px;line-height:1.5;color:#485166;}
 
 /* 공통 : 범례 */
@@ -49,19 +49,13 @@
 .fd-scale{flex:none;display:flex;flex-direction:column;gap:28px;width:300px;height:320px;padding:23px;}
 .fd-scale-head{display:flex;align-items:center;justify-content:space-between;gap:8px;}
 .fd-scale-tit{display:flex;align-items:center;gap:4px;white-space:nowrap;}
-.btn-fd-info{flex:none;display:block;width:20px;height:20px;padding:0;border:0;background:none;cursor:pointer;}
-.btn-fd-info img{display:block;width:100%;height:100%;}
-.fd-year-form{flex:none;display:flex;align-items:center;gap:4px;}
-.fd-scale .fd-year-form select{min-width:0;width:74px;height:32px !important;min-height:0;line-height:30px;padding:0 24px 0 10px;border:1px solid #b1b8be;border-radius:4px;font-size:14px;background-position:right 6px top 50%;background-size:auto 16px;}
-.fd-year-form .btn-xsm{min-width:0;padding:0 10px;font-size:14px;font-weight:600;}
 .fd-scale-list{display:flex;flex-direction:column;gap:20px;}
 .fd-scale-list .row{display:flex;align-items:center;gap:4px;line-height:1.5;color:inherit;text-decoration:none;white-space:nowrap;}
 .fd-scale-list .lbl{flex:1;font-size:17px;font-weight:600;color:#33363d;}
 .fd-scale-list .val{font-size:15px;color:#33363d;}
 .fd-scale-list .val strong{font-size:19px;font-weight:700;color:#191b2e;}
-.ico-fd-arrow{flex:none;display:block;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6 3L11 8L6 13' stroke='%2333363D' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat 50% 50%;}
 .fd-scale-list a.row:hover .lbl,.fd-scale-list a.row:focus-visible .lbl{color:#0b50d0;text-decoration:underline;}
-.fd-scale-list .sub{display:flex;align-items:center;justify-content:space-between;margin-top:6px !important;padding-right:20px;font-size:14px;line-height:1.5;color:#58616a;white-space:nowrap;}
+.fd-scale-list .sub{display:flex;align-items:center;justify-content:space-between;margin-top:6px !important;font-size:14px;line-height:1.5;color:#58616a;white-space:nowrap;}
 .fd-scale-list .sub b{font-weight:700;color:#1f2228;}
 .fd-gbar-card{flex:1;min-width:0;display:flex;flex-direction:column;gap:24px;height:320px;padding:23px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);}
 .fd-gbar-card .fd-gbar{flex:1;min-height:0;}
@@ -82,9 +76,9 @@
 
 .fd-flow-col{flex:1;min-width:0;display:flex;flex-direction:column;gap:16px;height:380px;}
 .fd-flow-col .fd-flow{min-height:0;}
-.fd-flow{flex:1;display:flex;flex-direction:column;gap:12px;padding:19px;}
+.fd-flow{flex:1;display:flex;flex-direction:column;gap:9px;padding:19px;}
 .fd-flow-top{display:flex;align-items:center;gap:24px;}
-.fd-flow-tit{flex:1;min-width:0;display:flex;align-items:center;gap:4px;margin:0;padding:0 1px;font-size:16px;font-weight:600;line-height:21px;color:#202938;white-space:nowrap;}
+.fd-flow-tit{flex:1;min-width:0;display:flex;align-items:center;gap:4px;margin:0;padding:0 1px;font-size:20px;font-weight:600;line-height:24px;color:#202938;white-space:nowrap;}
 .fd-flow-tit span{font-size:11px;font-weight:500;line-height:normal;color:#6b7888;}
 .fd-progress{flex:1;min-width:0;display:flex;align-items:center;gap:16px;}
 .fd-progress .track{position:relative;flex:1;min-width:0;height:20px;border-radius:4px;background:#fff;overflow:hidden;}
@@ -96,7 +90,7 @@
 .fd-flow-body{display:flex;align-items:flex-end;gap:32px;}
 /* 최근 5년 추이 */
 .fd-trend{position:relative;flex:none;width:449px;height:109px;}
-.fd-trend-plot{position:absolute;top:0;left:11px;right:13px;height:88px;display:flex;justify-content:space-between;}
+.fd-trend-plot{position:absolute;top:10px;left:11px;right:13px;height:78px;display:flex;justify-content:space-between;}
 .fd-trend-plot:after{content:'';position:absolute;top:100%;left:-11px;right:-13px;height:1px;background:#485166;}
 .fd-flow-exp .fd-trend-plot:after{background:#363b4a;}
 .fd-trend-plot li{position:relative;display:flex;align-items:flex-end;width:36px;}
